@@ -201,7 +201,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--gr);outline-off
 
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const WA='628988265623',KEY='spaflow:v1',pad=n=>String(n).padStart(2,'0');
+const WA='6285353711813',KEY='spaflow:v1',pad=n=>String(n).padStart(2,'0');
 let db={b:[],t:[]},warned=false;
 try{const r=localStorage.getItem(KEY);if(r)db=JSON.parse(r)}catch(e){}
 const S={bt:'baru',ar:'OTW',pay:'cash',ct:'wa'},CL={wa:'WhatsApp',tele:'Michat'},stC={'OTW':'otw','Sudah Datang':'dtg','Menunggu':'tgg'},na=a=>({'Otw':'OTW','Sudah datang':'Sudah Datang'}[a]||a),QI=['Belum Deal2an','Santai Aja','Bawa Rokok','150','2x Main'],PT={cash:'Cash',tf:'TF'},CT={wa:'WA',tele:'MC'},ord=a=>[...a.filter(x=>x.done).sort((p,q)=>(p.cno||0)-(q.cno||0)||p.ts-q.ts),...a.filter(x=>!x.done).sort((p,q)=>p.ts-q.ts)];
